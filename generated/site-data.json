@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-01T22:13:26Z",
+  "generated_at": "2026-12-03T03:26:07Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,22 +945,35 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-01T22:13:26Z",
+    "generated_at": "2026-12-03T03:26:07Z",
     "total_stats": {
-      "count": 465,
+      "count": 466,
       "distance": 2089493,
-      "moving_time": 1212318,
-      "elapsed_time": 1300822,
+      "moving_time": 1216089,
+      "elapsed_time": 1304593,
       "elevation_gain": 34130.214251000005
     },
     "year_to_date_stats": {
-      "count": 118,
+      "count": 119,
       "distance": 297267,
-      "moving_time": 354230,
-      "elapsed_time": 367109,
+      "moving_time": 358001,
+      "elapsed_time": 370880,
       "elevation_gain": 3902.969475000001
     },
     "recent_activities": [
+      {
+        "id": 217409495,
+        "name": "Afternoon Training",
+        "distance": 0,
+        "moving_time": 3771,
+        "elapsed_time": 3771,
+        "type": "Workout",
+        "start_date": "2026-12-02T15:44:31Z",
+        "start_date_local": "2026-12-02T15:44:31Z",
+        "average_heartrate": 113,
+        "max_heartrate": 157,
+        "calories": 453
+      },
       {
         "id": 215003429,
         "name": "Afternoon Training",
@@ -1089,23 +1102,6 @@
         "average_heartrate": 126,
         "max_heartrate": 165,
         "calories": 532
-      },
-      {
-        "id": 198544571,
-        "name": "Morning Laufen",
-        "distance": 5027,
-        "moving_time": 1835,
-        "elapsed_time": 1836,
-        "total_elevation_gain": 40.67923,
-        "type": "Run",
-        "start_date": "2026-10-18T09:23:43Z",
-        "start_date_local": "2026-10-18T09:23:43Z",
-        "average_pace": 6.084945843981989,
-        "average_speed": 2.739,
-        "max_speed": 3.289,
-        "average_heartrate": 174,
-        "max_heartrate": 190,
-        "calories": 443
       }
     ],
     "best_activities": {
@@ -1446,11 +1442,24 @@
       {
         "type": "training",
         "label": "Training",
-        "count": 185,
-        "total_time": 398298,
+        "count": 186,
+        "total_time": 402069,
         "total_distance": 321751,
-        "avg_heartrate": 102.51086956521739,
+        "avg_heartrate": 102.56756756756756,
         "activities": [
+          {
+            "id": 217409495,
+            "name": "Afternoon Training",
+            "distance": 0,
+            "moving_time": 3771,
+            "elapsed_time": 3771,
+            "type": "Workout",
+            "start_date": "2026-12-02T15:44:31Z",
+            "start_date_local": "2026-12-02T15:44:31Z",
+            "average_heartrate": 113,
+            "max_heartrate": 157,
+            "calories": 453
+          },
           {
             "id": 215003429,
             "name": "Afternoon Training",
@@ -1506,19 +1515,6 @@
             "average_heartrate": 105,
             "max_heartrate": 148,
             "calories": 699
-          },
-          {
-            "id": 206240298,
-            "name": "Afternoon Training",
-            "distance": 0,
-            "moving_time": 3612,
-            "elapsed_time": 3612,
-            "type": "Workout",
-            "start_date": "2026-11-05T16:50:49Z",
-            "start_date_local": "2026-11-05T16:50:49Z",
-            "average_heartrate": 114,
-            "max_heartrate": 152,
-            "calories": 442
           }
         ]
       }
@@ -1829,22 +1825,20 @@
         "count": 7,
         "distance": 31467,
         "time": 40593
+      },
+      {
+        "month": "2026-12",
+        "count": 1,
+        "distance": 0,
+        "time": 3771
       }
     ],
     "year": "2026"
   },
   "github_stats": {
-    "commits_year": 1769,
+    "commits_year": 1771,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-02",
-        "count": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0
-      },
       {
         "date": "2025-12-04",
         "count": 0
@@ -3296,6 +3290,14 @@
       {
         "date": "2026-12-01",
         "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 4
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0
       }
     ],
     "language_share": [
@@ -4066,30 +4068,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-01",
-      "ctl": 14.242457,
-      "atl": 21.067287,
-      "form": -6.82483,
-      "resting_heartrate": 55,
-      "hrv": 56,
-      "sleep_time": 27420,
-      "sleep_score": 77,
-      "sleep_quality": 3,
-      "steps": 3273
-    },
-    {
-      "date": "2026-06-02",
-      "ctl": 13.907356,
-      "atl": 18.262766,
-      "form": -4.355409999999999,
-      "resting_heartrate": 54,
-      "hrv": 53,
-      "sleep_time": 28020,
-      "sleep_score": 88,
-      "sleep_quality": 2,
-      "steps": 2677
-    },
     {
       "date": "2026-06-03",
       "ctl": 14.450687,
@@ -5986,7 +5964,25 @@
       "sleep_time": 25920,
       "sleep_score": 81,
       "sleep_quality": 2,
-      "steps": 1552
+      "steps": 4302
+    },
+    {
+      "date": "2026-12-02",
+      "ctl": 9.405145,
+      "atl": 9.915205,
+      "form": -0.5100600000000011,
+      "resting_heartrate": 55,
+      "hrv": 55,
+      "sleep_time": 27180,
+      "sleep_score": 77,
+      "sleep_quality": 3,
+      "steps": 5458
+    },
+    {
+      "date": "2026-12-03",
+      "ctl": 9.183858,
+      "atl": 8.595272,
+      "form": 0.5885860000000012
     }
   ]
 }
