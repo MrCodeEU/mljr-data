@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-05T12:55:54Z",
+  "generated_at": "2026-12-06T12:53:11Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-05T12:55:54Z",
+    "generated_at": "2026-12-06T12:53:11Z",
     "total_stats": {
       "count": 466,
       "distance": 2089493,
@@ -1836,13 +1836,9 @@
     "year": "2026"
   },
   "github_stats": {
-    "commits_year": 1776,
+    "commits_year": 1777,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0
@@ -3297,6 +3293,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
         "count": 0
       }
     ],
@@ -4068,18 +4068,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-05",
-      "ctl": 13.778687,
-      "atl": 15.598495,
-      "form": -1.819808,
-      "resting_heartrate": 53,
-      "hrv": 51,
-      "sleep_time": 22980,
-      "sleep_score": 60,
-      "sleep_quality": 3,
-      "steps": 911
-    },
     {
       "date": "2026-06-06",
       "ctl": 14.513271,
@@ -5986,7 +5974,18 @@
       "sleep_time": 29280,
       "sleep_score": 82,
       "sleep_quality": 2,
-      "steps": 73
+      "steps": 9038
+    },
+    {
+      "date": "2026-12-06",
+      "ctl": 8.550748,
+      "atl": 5.599296,
+      "form": 2.9514520000000006,
+      "resting_heartrate": 55,
+      "sleep_time": 26340,
+      "sleep_score": 69,
+      "sleep_quality": 3,
+      "steps": 41
     }
   ]
 }
