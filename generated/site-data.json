@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-06T12:53:11Z",
+  "generated_at": "2026-12-07T14:41:01Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-06T12:53:11Z",
+    "generated_at": "2026-12-07T14:41:01Z",
     "total_stats": {
       "count": 466,
       "distance": 2089493,
@@ -1839,10 +1839,6 @@
     "commits_year": 1777,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-07",
-        "count": 0
-      },
       {
         "date": "2025-12-08",
         "count": 0
@@ -3298,6 +3294,10 @@
       {
         "date": "2026-12-06",
         "count": 0
+      },
+      {
+        "date": "2026-12-07",
+        "count": 0
       }
     ],
     "language_share": [
@@ -4068,18 +4068,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-06",
-      "ctl": 14.513271,
-      "atl": 19.512486,
-      "form": -4.9992149999999995,
-      "resting_heartrate": 58,
-      "hrv": 45,
-      "sleep_time": 25740,
-      "sleep_score": 79,
-      "sleep_quality": 3,
-      "steps": 3487
-    },
     {
       "date": "2026-06-07",
       "ctl": 14.171799,
@@ -5960,6 +5948,7 @@
       "atl": 7.451051,
       "form": 1.5167260000000002,
       "resting_heartrate": 53,
+      "hrv": 52,
       "sleep_time": 26400,
       "sleep_score": 82,
       "sleep_quality": 2,
@@ -5971,6 +5960,7 @@
       "atl": 6.4591517,
       "form": 2.2976293000000005,
       "resting_heartrate": 55,
+      "hrv": 56,
       "sleep_time": 29280,
       "sleep_score": 82,
       "sleep_quality": 2,
@@ -5982,10 +5972,23 @@
       "atl": 5.599296,
       "form": 2.9514520000000006,
       "resting_heartrate": 55,
-      "sleep_time": 26340,
-      "sleep_score": 69,
+      "hrv": 56,
+      "sleep_time": 26760,
+      "sleep_score": 70,
       "sleep_quality": 3,
-      "steps": 41
+      "steps": 5475
+    },
+    {
+      "date": "2026-12-07",
+      "ctl": 8.349564,
+      "atl": 4.853906,
+      "form": 3.4956580000000006,
+      "resting_heartrate": 53,
+      "hrv": 52,
+      "sleep_time": 25020,
+      "sleep_score": 75,
+      "sleep_quality": 3,
+      "steps": 91
     }
   ]
 }
