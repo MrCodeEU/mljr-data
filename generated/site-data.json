@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-10T19:13:46Z",
+  "generated_at": "2026-12-11T20:27:36Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,22 +945,35 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-10T19:13:46Z",
+    "generated_at": "2026-12-11T20:27:36Z",
     "total_stats": {
-      "count": 467,
+      "count": 468,
       "distance": 2161005,
-      "moving_time": 1234377,
-      "elapsed_time": 1326749,
+      "moving_time": 1238211,
+      "elapsed_time": 1330583,
       "elevation_gain": 41786.41525099999
     },
     "year_to_date_stats": {
-      "count": 120,
+      "count": 121,
       "distance": 368779,
-      "moving_time": 376289,
-      "elapsed_time": 393036,
+      "moving_time": 380123,
+      "elapsed_time": 396870,
       "elevation_gain": 11559.170474999997
     },
     "recent_activities": [
+      {
+        "id": 221283892,
+        "name": "Lunch Training",
+        "distance": 0,
+        "moving_time": 3834,
+        "elapsed_time": 3834,
+        "type": "Workout",
+        "start_date": "2026-12-11T13:31:08Z",
+        "start_date_local": "2026-12-11T13:31:08Z",
+        "average_heartrate": 114,
+        "max_heartrate": 162,
+        "calories": 471
+      },
       {
         "id": 219951812,
         "name": "Morning Backcountry-Ski",
@@ -1093,19 +1106,6 @@
         "average_heartrate": 176,
         "max_heartrate": 190,
         "calories": 442
-      },
-      {
-        "id": 200430917,
-        "name": "Afternoon Training",
-        "distance": 0,
-        "moving_time": 4174,
-        "elapsed_time": 4174,
-        "type": "Workout",
-        "start_date": "2026-10-22T16:54:27Z",
-        "start_date_local": "2026-10-22T16:54:27Z",
-        "average_heartrate": 105,
-        "max_heartrate": 139,
-        "calories": 439
       }
     ],
     "best_activities": {
@@ -1446,11 +1446,24 @@
       {
         "type": "training",
         "label": "Training",
-        "count": 187,
-        "total_time": 420357,
+        "count": 188,
+        "total_time": 424191,
         "total_distance": 393263,
-        "avg_heartrate": 102.61290322580645,
+        "avg_heartrate": 102.67379679144385,
         "activities": [
+          {
+            "id": 221283892,
+            "name": "Lunch Training",
+            "distance": 0,
+            "moving_time": 3834,
+            "elapsed_time": 3834,
+            "type": "Workout",
+            "start_date": "2026-12-11T13:31:08Z",
+            "start_date_local": "2026-12-11T13:31:08Z",
+            "average_heartrate": 114,
+            "max_heartrate": 162,
+            "calories": 471
+          },
           {
             "id": 219951812,
             "name": "Morning Backcountry-Ski",
@@ -1506,23 +1519,6 @@
             "average_heartrate": 115,
             "max_heartrate": 151,
             "calories": 450
-          },
-          {
-            "id": 209943881,
-            "name": "Morning Wanderung",
-            "distance": 21401,
-            "moving_time": 19584,
-            "elapsed_time": 21539,
-            "total_elevation_gain": 1041,
-            "type": "Hike",
-            "start_date": "2026-11-14T09:07:28Z",
-            "start_date_local": "2026-11-14T09:07:28Z",
-            "average_pace": 16.76727028839705,
-            "average_speed": 0.994,
-            "max_speed": 3.04,
-            "average_heartrate": 124,
-            "max_heartrate": 176,
-            "calories": 3076
           }
         ]
       }
@@ -1836,9 +1832,9 @@
       },
       {
         "month": "2026-12",
-        "count": 2,
+        "count": 3,
         "distance": 71512,
-        "time": 22059
+        "time": 25893
       }
     ],
     "year": "2026"
@@ -1847,10 +1843,6 @@
     "commits_year": 1768,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-11",
-        "count": 0
-      },
       {
         "date": "2025-12-12",
         "count": 11
@@ -3306,6 +3298,10 @@
       {
         "date": "2026-12-10",
         "count": 0
+      },
+      {
+        "date": "2026-12-11",
+        "count": 0
       }
     ],
     "language_share": [
@@ -4076,18 +4072,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-10",
-      "ctl": 14.910221,
-      "atl": 19.514439,
-      "form": -4.6042179999999995,
-      "resting_heartrate": 53,
-      "hrv": 52,
-      "sleep_time": 23340,
-      "sleep_score": 69,
-      "sleep_quality": 3,
-      "steps": 1537
-    },
     {
       "date": "2026-06-11",
       "ctl": 14.559409,
@@ -5992,10 +5976,21 @@
       "atl": 13.265885,
       "form": -3.226065,
       "resting_heartrate": 56,
-      "sleep_time": 26160,
-      "sleep_score": 77,
+      "sleep_time": 25740,
+      "sleep_score": 74,
       "sleep_quality": 3,
-      "steps": 5
+      "steps": 4052
+    },
+    {
+      "date": "2026-12-11",
+      "ctl": 9.803599,
+      "atl": 14.961078,
+      "form": -5.157479,
+      "resting_heartrate": 53,
+      "sleep_time": 24480,
+      "sleep_score": 69,
+      "sleep_quality": 3,
+      "steps": 3341
     }
   ]
 }
