@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-12T19:17:10Z",
+  "generated_at": "2026-12-13T18:50:10Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-12T19:17:10Z",
+    "generated_at": "2026-12-13T18:50:10Z",
     "total_stats": {
       "count": 468,
       "distance": 2161005,
@@ -1843,10 +1843,6 @@
     "commits_year": 1758,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-13",
-        "count": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0
@@ -3302,6 +3298,10 @@
       {
         "date": "2026-12-12",
         "count": 1
+      },
+      {
+        "date": "2026-12-13",
+        "count": 0
       }
     ],
     "language_share": [
@@ -4072,18 +4072,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-12",
-      "ctl": 15.369739,
-      "atl": 23.495651,
-      "form": -8.125912,
-      "resting_heartrate": 57,
-      "hrv": 50,
-      "sleep_time": 24480,
-      "sleep_score": 69,
-      "sleep_quality": 3,
-      "steps": 6113
-    },
     {
       "date": "2026-06-13",
       "ctl": 15.008115,
@@ -5964,6 +5952,7 @@
       "atl": 13.265885,
       "form": -3.226065,
       "resting_heartrate": 56,
+      "hrv": 52,
       "sleep_time": 25740,
       "sleep_score": 74,
       "sleep_quality": 3,
@@ -5975,6 +5964,7 @@
       "atl": 14.961078,
       "form": -5.157479,
       "resting_heartrate": 53,
+      "hrv": 54,
       "sleep_time": 24480,
       "sleep_score": 69,
       "sleep_quality": 3,
@@ -5986,10 +5976,23 @@
       "atl": 12.969428,
       "form": -3.396491000000001,
       "resting_heartrate": 65,
+      "hrv": 46,
       "sleep_time": 28080,
       "sleep_score": 84,
       "sleep_quality": 2,
-      "steps": 2207
+      "steps": 2683
+    },
+    {
+      "date": "2026-12-13",
+      "ctl": 9.347702,
+      "atl": 11.24291,
+      "form": -1.8952080000000002,
+      "resting_heartrate": 59,
+      "hrv": 59,
+      "sleep_time": 24720,
+      "sleep_score": 69,
+      "sleep_quality": 3,
+      "steps": 131
     }
   ]
 }
