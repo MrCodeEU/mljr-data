@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-16T00:00:31Z",
+  "generated_at": "2026-12-16T15:04:14Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-16T00:00:31Z",
+    "generated_at": "2026-12-16T15:04:14Z",
     "total_stats": {
       "count": 468,
       "distance": 2161005,
@@ -5975,16 +5975,21 @@
       "atl": 8.4487915,
       "form": 0.46421449999999886,
       "resting_heartrate": 55,
-      "sleep_time": 23520,
+      "sleep_time": 23700,
       "sleep_score": 71,
       "sleep_quality": 3,
-      "steps": 89
+      "steps": 797
     },
     {
       "date": "2026-12-16",
       "ctl": 8.703298,
       "atl": 7.3240705,
-      "form": 1.3792274999999998
+      "form": 1.3792274999999998,
+      "resting_heartrate": 52,
+      "sleep_time": 23880,
+      "sleep_score": 69,
+      "sleep_quality": 3,
+      "steps": 6
     }
   ]
 }
