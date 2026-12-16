@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-14T20:25:04Z",
+  "generated_at": "2026-12-16T00:00:31Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-14T20:25:04Z",
+    "generated_at": "2026-12-16T00:00:31Z",
     "total_stats": {
       "count": 468,
       "distance": 2161005,
@@ -1840,17 +1840,9 @@
     "year": "2026"
   },
   "github_stats": {
-    "commits_year": 1762,
+    "commits_year": 1759,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-15",
-        "count": 0
-      },
-      {
-        "date": "2025-12-16",
-        "count": 3
-      },
       {
         "date": "2025-12-17",
         "count": 1
@@ -3302,6 +3294,14 @@
       {
         "date": "2026-12-14",
         "count": 8
+      },
+      {
+        "date": "2026-12-15",
+        "count": 0
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0
       }
     ],
     "language_share": [
@@ -4072,30 +4072,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-14",
-      "ctl": 16.443151,
-      "atl": 27.773727,
-      "form": -11.330576,
-      "resting_heartrate": 54,
-      "hrv": 52,
-      "sleep_time": 23580,
-      "sleep_score": 71,
-      "sleep_quality": 3,
-      "steps": 9279
-    },
-    {
-      "date": "2026-06-15",
-      "ctl": 16.62095,
-      "atl": 27.27136,
-      "form": -10.65041,
-      "resting_heartrate": 58,
-      "hrv": 47,
-      "sleep_time": 31740,
-      "sleep_score": 87,
-      "sleep_quality": 2,
-      "steps": 1027
-    },
     {
       "date": "2026-06-16",
       "ctl": 16.229887,
@@ -5988,10 +5964,27 @@
       "atl": 9.74623,
       "form": -0.6184630000000002,
       "resting_heartrate": 52,
-      "sleep_time": 25560,
-      "sleep_score": 74,
+      "sleep_time": 25740,
+      "sleep_score": 75,
       "sleep_quality": 3,
-      "steps": 4
+      "steps": 3530
+    },
+    {
+      "date": "2026-12-15",
+      "ctl": 8.913006,
+      "atl": 8.4487915,
+      "form": 0.46421449999999886,
+      "resting_heartrate": 55,
+      "sleep_time": 23520,
+      "sleep_score": 71,
+      "sleep_quality": 3,
+      "steps": 89
+    },
+    {
+      "date": "2026-12-16",
+      "ctl": 8.703298,
+      "atl": 7.3240705,
+      "form": 1.3792274999999998
     }
   ]
 }
