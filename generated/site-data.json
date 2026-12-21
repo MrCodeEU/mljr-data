@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-20T09:55:11Z",
+  "generated_at": "2026-12-21T11:30:51Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -205,7 +205,7 @@
       "description_de": "Ein SvelteKit-Wortfinder und Anagramm-Löser: Buchstaben eingeben, alle daraus bildbaren Wörter erhalten — auf Englisch oder Deutsch, gefiltert auf eine wählbare Längenspanne. Basiert auf Wortlisten mit 450k+ bzw. 670k+ Einträgen, indexiert für schnelle Frequenzkarten-Lookups.",
       "url": "https://github.com/MrCodeEU/WordWiz",
       "stars": 0,
-      "language": "JavaScript",
+      "language": "Svelte",
       "topics": [
         "TypeScript",
         "SvelteKit",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-20T09:55:11Z",
+    "generated_at": "2026-12-21T11:30:51Z",
     "total_stats": {
       "count": 468,
       "distance": 2161005,
@@ -1840,13 +1840,9 @@
     "year": "2026"
   },
   "github_stats": {
-    "commits_year": 1788,
+    "commits_year": 1789,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-21",
-        "count": 9
-      },
       {
         "date": "2025-12-22",
         "count": 13
@@ -3301,133 +3297,137 @@
       },
       {
         "date": "2026-12-20",
-        "count": 5
+        "count": 24
+      },
+      {
+        "date": "2026-12-21",
+        "count": 0
       }
     ],
     "language_share": [
       {
         "name": "Go",
-        "pct": 33.369418876731444
+        "pct": 33.38271608882187
       },
       {
         "name": "Svelte",
-        "pct": 15.916187891328478
+        "pct": 15.931695529622733
       },
       {
         "name": "JavaScript",
-        "pct": 9.432453914371608
+        "pct": 9.405671216801743
       },
       {
         "name": "HTML",
-        "pct": 6.804622580078849
+        "pct": 6.804777322373823
       },
       {
         "name": "CSS",
-        "pct": 6.144550728992998
+        "pct": 6.1359737533982255
       },
       {
         "name": "TypeScript",
-        "pct": 4.393690637688873
+        "pct": 4.390526284404207
       },
       {
         "name": "Shell",
-        "pct": 3.9786591769580144
+        "pct": 3.9774149099184
       },
       {
         "name": "Rust",
-        "pct": 2.833446365567082
+        "pct": 2.8325602469616964
       },
       {
         "name": "TeX",
-        "pct": 2.529474317227943
+        "pct": 2.528683261402225
       },
       {
         "name": "C#",
-        "pct": 2.3134736797114983
+        "pct": 2.3127501749028054
       },
       {
         "name": "Puppet",
-        "pct": 2.185204785181391
+        "pct": 2.1845213945796633
       },
       {
         "name": "Python",
-        "pct": 1.7568584446529405
+        "pct": 1.7563090130583447
       },
       {
         "name": "Kotlin",
-        "pct": 1.5896435267148747
+        "pct": 1.591422521518103
       },
       {
         "name": "Dart",
-        "pct": 1.5709760652386502
+        "pct": 1.5778189700061656
       },
       {
         "name": "ASP.NET",
-        "pct": 1.2098232656087506
+        "pct": 1.2094449112068772
       },
       {
         "name": "Ruby",
-        "pct": 0.754008328057867
+        "pct": 0.757359760960842
       },
       {
         "name": "Vue",
-        "pct": 0.5569081624141049
+        "pct": 0.5567339975912928
       },
       {
         "name": "ShaderLab",
-        "pct": 0.5358706523339087
+        "pct": 0.5357030666824265
       },
       {
         "name": "Makefile",
-        "pct": 0.48346328545058453
+        "pct": 0.48331208943097226
       },
       {
         "name": "SCSS",
-        "pct": 0.30427163313458433
+        "pct": 0.30417647666418557
       },
       {
         "name": "HCL",
-        "pct": 0.26499939517158516
+        "pct": 0.2649165205150075
       },
       {
         "name": "Dockerfile",
-        "pct": 0.23426865259874163
+        "pct": 0.23436842783409098
       },
       {
         "name": "Typst",
-        "pct": 0.209063585141899
+        "pct": 0.20899820358580035
       },
       {
         "name": "Swift",
-        "pct": 0.16768093873098144
+        "pct": 0.17130891189690478
       },
       {
         "name": "Java",
-        "pct": 0.14693635600633229
+        "pct": 0.14689040382581917
       },
       {
         "name": "HLSL",
-        "pct": 0.09316421394375489
+        "pct": 0.09313507820844155
       },
       {
         "name": "Go Template",
-        "pct": 0.08989541095344591
+        "pct": 0.0898672974881082
       },
       {
         "name": "NSIS",
-        "pct": 0.08259885682436521
+        "pct": 0.08257302524883052
       },
       {
         "name": "GLSL",
-        "pct": 0.04125615505284043
+        "pct": 0.04124325279817867
       },
       {
         "name": "Objective-C",
-        "pct": 0.005805287591750341
+        "pct": 0.0058034720735858965
       },
       {
         "name": "Vim Snippet",
-        "pct": 0.001324830539860456
+        "pct": 0.001324416218627974
       }
     ]
   },
@@ -4072,18 +4072,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-20",
-      "ctl": 16.611837,
-      "atl": 24.27923,
-      "form": -7.667392999999997,
-      "resting_heartrate": 56,
-      "hrv": 55,
-      "sleep_time": 26520,
-      "sleep_score": 81,
-      "sleep_quality": 2,
-      "steps": 3162
-    },
     {
       "date": "2026-06-21",
       "ctl": 17.820913,
@@ -5974,13 +5962,29 @@
       "sleep_time": 23400,
       "sleep_score": 71,
       "sleep_quality": 3,
-      "steps": 72
+      "steps": 3200
     },
     {
       "date": "2026-12-20",
       "ctl": 7.912659,
       "atl": 4.1360354,
-      "form": 3.7766235999999997
+      "form": 3.7766235999999997,
+      "resting_heartrate": 54,
+      "sleep_time": 33660,
+      "sleep_score": 78,
+      "sleep_quality": 3,
+      "steps": 6414
+    },
+    {
+      "date": "2026-12-21",
+      "ctl": 7.7264876,
+      "atl": 3.5854378,
+      "form": 4.141049799999999,
+      "resting_heartrate": 52,
+      "sleep_time": 26640,
+      "sleep_score": 84,
+      "sleep_quality": 2,
+      "steps": 11
     }
   ]
 }
