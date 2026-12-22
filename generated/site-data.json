@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-21T11:30:51Z",
+  "generated_at": "2026-12-22T10:59:20Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-21T11:30:51Z",
+    "generated_at": "2026-12-22T10:59:20Z",
     "total_stats": {
       "count": 468,
       "distance": 2161005,
@@ -1840,13 +1840,9 @@
     "year": "2026"
   },
   "github_stats": {
-    "commits_year": 1789,
+    "commits_year": 1787,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-22",
-        "count": 13
-      },
       {
         "date": "2025-12-23",
         "count": 10
@@ -3301,133 +3297,141 @@
       },
       {
         "date": "2026-12-21",
+        "count": 20
+      },
+      {
+        "date": "2026-12-22",
         "count": 0
       }
     ],
     "language_share": [
       {
         "name": "Go",
-        "pct": 33.38271608882187
+        "pct": 33.41803105531471
       },
       {
         "name": "Svelte",
-        "pct": 15.931695529622733
+        "pct": 15.902429659194029
       },
       {
         "name": "JavaScript",
-        "pct": 9.405671216801743
+        "pct": 9.388393385034616
       },
       {
         "name": "HTML",
-        "pct": 6.804777322373823
+        "pct": 6.7922772258811115
       },
       {
         "name": "CSS",
-        "pct": 6.1359737533982255
+        "pct": 6.124702221596292
       },
       {
         "name": "TypeScript",
-        "pct": 4.390526284404207
+        "pct": 4.38246106792337
       },
       {
         "name": "Shell",
-        "pct": 3.9774149099184
+        "pct": 4.014325250412871
       },
       {
         "name": "Rust",
-        "pct": 2.8325602469616964
+        "pct": 2.8273569501114055
       },
       {
         "name": "TeX",
-        "pct": 2.528683261402225
+        "pct": 2.5240381740952387
       },
       {
         "name": "C#",
-        "pct": 2.3127501749028054
+        "pct": 2.3085017478080982
       },
       {
         "name": "Puppet",
-        "pct": 2.1845213945796633
+        "pct": 2.202384353031992
       },
       {
         "name": "Python",
-        "pct": 1.7563090130583447
+        "pct": 1.7530827455268467
       },
       {
         "name": "Kotlin",
-        "pct": 1.591422521518103
+        "pct": 1.5884991437002511
       },
       {
         "name": "Dart",
-        "pct": 1.5778189700061656
+        "pct": 1.5749205813537905
       },
       {
         "name": "ASP.NET",
-        "pct": 1.2094449112068772
+        "pct": 1.207223210572678
       },
       {
         "name": "Ruby",
-        "pct": 0.757359760960842
+        "pct": 0.7682118149435931
       },
       {
         "name": "Vue",
-        "pct": 0.5567339975912928
+        "pct": 0.5557113001008428
       },
       {
         "name": "ShaderLab",
-        "pct": 0.5357030666824265
+        "pct": 0.534719002148389
       },
       {
         "name": "Makefile",
-        "pct": 0.48331208943097226
+        "pct": 0.48240433557384044
       },
       {
         "name": "SCSS",
-        "pct": 0.30417647666418557
+        "pct": 0.30361771696802126
       },
       {
         "name": "HCL",
-        "pct": 0.2649165205150075
+        "pct": 0.2644298797460197
       },
       {
         "name": "Dockerfile",
-        "pct": 0.23436842783409098
+        "pct": 0.23393790265685432
       },
       {
         "name": "Typst",
-        "pct": 0.20899820358580035
+        "pct": 0.20861428246864108
       },
       {
         "name": "Swift",
-        "pct": 0.17130891189690478
+        "pct": 0.17099422446081017
       },
       {
         "name": "Java",
-        "pct": 0.14689040382581917
+        "pct": 0.14662057218626812
       },
       {
         "name": "HLSL",
-        "pct": 0.09313507820844155
+        "pct": 0.09296399289450573
       },
       {
         "name": "Go Template",
-        "pct": 0.0898672974881082
+        "pct": 0.08970221495315928
       },
       {
         "name": "NSIS",
-        "pct": 0.08257302524883052
+        "pct": 0.0824213419924348
       },
       {
         "name": "GLSL",
-        "pct": 0.04124325279817867
+        "pct": 0.04116749063650507
+      },
+      {
+        "name": "jq",
+        "pct": 0.008742362058680116
       },
       {
         "name": "Objective-C",
-        "pct": 0.0058034720735858965
+        "pct": 0.005792811333715092
       },
       {
         "name": "Vim Snippet",
-        "pct": 0.001324416218627974
+        "pct": 0.001321983320423513
       }
     ]
   },
@@ -4072,18 +4076,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-21",
-      "ctl": 17.820913,
-      "atl": 30.09943,
-      "form": -12.278517,
-      "resting_heartrate": 56,
-      "hrv": 50,
-      "sleep_time": 28620,
-      "sleep_score": 87,
-      "sleep_quality": 2,
-      "steps": 9621
-    },
     {
       "date": "2026-06-22",
       "ctl": 17.401617,
@@ -5904,6 +5896,7 @@
       "atl": 9.74623,
       "form": -0.6184630000000002,
       "resting_heartrate": 52,
+      "hrv": 62,
       "sleep_time": 25740,
       "sleep_score": 75,
       "sleep_quality": 3,
@@ -5915,6 +5908,7 @@
       "atl": 8.4487915,
       "form": 0.46421449999999886,
       "resting_heartrate": 55,
+      "hrv": 62,
       "sleep_time": 23700,
       "sleep_score": 71,
       "sleep_quality": 3,
@@ -5926,6 +5920,7 @@
       "atl": 7.3240705,
       "form": 1.3792274999999998,
       "resting_heartrate": 52,
+      "hrv": 59,
       "sleep_time": 23940,
       "sleep_score": 72,
       "sleep_quality": 3,
@@ -5937,6 +5932,7 @@
       "atl": 6.349075,
       "form": 2.1494489999999997,
       "resting_heartrate": 53,
+      "hrv": 50,
       "sleep_time": 25560,
       "sleep_score": 84,
       "sleep_quality": 2,
@@ -5948,6 +5944,7 @@
       "atl": 5.503873,
       "form": 2.794695,
       "resting_heartrate": 55,
+      "hrv": 52,
       "sleep_time": 26940,
       "sleep_score": 88,
       "sleep_quality": 2,
@@ -5959,6 +5956,7 @@
       "atl": 4.771186,
       "form": 3.3321299999999994,
       "resting_heartrate": 52,
+      "hrv": 57,
       "sleep_time": 23400,
       "sleep_score": 71,
       "sleep_quality": 3,
@@ -5970,6 +5968,7 @@
       "atl": 4.1360354,
       "form": 3.7766235999999997,
       "resting_heartrate": 54,
+      "hrv": 59,
       "sleep_time": 33660,
       "sleep_score": 78,
       "sleep_quality": 3,
@@ -5981,10 +5980,22 @@
       "atl": 3.5854378,
       "form": 4.141049799999999,
       "resting_heartrate": 52,
+      "hrv": 56,
       "sleep_time": 26640,
-      "sleep_score": 84,
+      "sleep_score": 86,
       "sleep_quality": 2,
-      "steps": 11
+      "steps": 3423
+    },
+    {
+      "date": "2026-12-22",
+      "ctl": 7.5446963,
+      "atl": 3.1081367,
+      "form": 4.4365596,
+      "resting_heartrate": 52,
+      "sleep_time": 25320,
+      "sleep_score": 79,
+      "sleep_quality": 3,
+      "steps": 20
     }
   ]
 }
