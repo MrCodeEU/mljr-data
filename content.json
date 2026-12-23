@@ -89,25 +89,27 @@
             "num": "5",
             "title": "Appliances and DR drill",
             "summary": "Unraid NAS, WD NAS and Home Assistant on the overlay; rebuild a host from the repo and backups alone.",
-            "status": "active"
+            "status": "done",
+            "date": "2026-11-26"
           },
           {
             "num": "6",
             "title": "Identity provider PoC",
-            "summary": "Zitadel against Authelia for web, Ziti and SSH login.",
-            "status": "planned"
+            "summary": "Zitadel against Authelia for web, Ziti and SSH login. Result: stay on Authelia.",
+            "status": "done",
+            "date": "2026-11-26"
           },
           {
             "num": "7",
             "title": "Host and LAN controls",
             "summary": "firewalld default deny, separate Docker networks, restricted egress.",
-            "status": "planned"
+            "status": "done"
           },
           {
             "num": "8",
             "title": "Final gate",
-            "summary": "Every metric measured again against the baseline.",
-            "status": "planned"
+            "summary": "Every metric measured again against the baseline. Tailscale stays as emergency access.",
+            "status": "done"
           }
         ]
       }
@@ -201,25 +203,27 @@
             "num": "5",
             "title": "Appliances und DR-Drill",
             "summary": "Unraid-NAS, WD-NAS und Home Assistant übers Overlay; Neuaufbau eines Hosts nur aus Repo und Backups.",
-            "status": "active"
+            "status": "done",
+            "date": "2026-11-26"
           },
           {
             "num": "6",
             "title": "Identity-Provider-PoC",
-            "summary": "Zitadel gegen Authelia für Web-, Ziti- und SSH-Login.",
-            "status": "planned"
+            "summary": "Zitadel gegen Authelia für Web-, Ziti- und SSH-Login. Ergebnis: Authelia bleibt.",
+            "status": "done",
+            "date": "2026-11-26"
           },
           {
             "num": "7",
             "title": "Kontrollen auf Host und LAN",
             "summary": "firewalld mit Default-Deny, getrennte Docker-Netze, eingeschränkter Egress.",
-            "status": "planned"
+            "status": "done"
           },
           {
             "num": "8",
             "title": "Abschluss-Gate",
-            "summary": "Alle Messwerte erneut gegen die Ausgangsbasis gemessen.",
-            "status": "planned"
+            "summary": "Alle Messwerte erneut gegen die Ausgangsbasis gemessen. Tailscale bleibt als Notfallzugang.",
+            "status": "done"
           }
         ]
       }
