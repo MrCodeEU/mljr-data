@@ -377,7 +377,7 @@
       "repo": "https://github.com/MrCodeEU/face-auth",
       "homepage": null,
       "featured": false,
-      "order": 50,
+      "order": 205,
       "topics": [
         "Rust",
         "PAM",
@@ -409,7 +409,7 @@
       "summary": "Self-hosted tool that adds your Dexcom glucose stats (time in range, min, max, average, sparkline) to Strava activity descriptions.",
       "repo": "https://github.com/MrCodeEU/glucava",
       "homepage": null,
-      "featured": false,
+      "featured": true,
       "topics": [
         "Go",
         "PocketBase",
@@ -427,7 +427,7 @@
         "/assets/portfolio/glucava/4.webp",
         "/assets/portfolio/glucava/5.webp"
       ],
-      "order": 5,
+      "order": 3,
       "description": "After a Strava activity ends, Glucava reads your glucose data (Dexcom Share, FreeStyle Libre, Nightscout) and writes time in range, min, max, average and a sparkline into the activity description, optionally with a glucose and heart rate chart photo. One Go binary with a PocketBase backend and a server-rendered web UI.",
       "description_de": "Nachdem eine Strava-Aktivität endet, liest Glucava deine Glukosedaten (Dexcom Share, FreeStyle Libre, Nightscout) und schreibt Zeit im Zielbereich, Min, Max, Durchschnitt und eine Sparkline in die Aktivitätsbeschreibung, optional mit einem Foto des Glukose- und Herzfrequenzverlaufs. Eine einzige Go-Binärdatei mit PocketBase-Backend und serverseitig gerenderter Weboberfläche.",
       "long_desc": "Strava's API is paywalled, and I wanted my blood glucose next to my runs and rides without paying for it. Glucava is a free, self-hosted answer: when an activity finishes it takes the glucose readings from the activity window and writes a short block into the description, for example \"TIR 92% | min 78 | max 164 | avg 112 mg/dL\" plus a sparkline. It replaces only its own block and leaves the rest of the text alone.\n\nSince there is no API access, the write goes through a headless Chrome session that drives Strava's edit page with the user's own session. To get that session, a remote sign-in browser shows up inside the web UI: you log in to Strava as usual, Glucava keeps only the cookies, encrypted, and never sees the password. Glucose comes from Dexcom Share, FreeStyle Libre (via LibreLinkUp) or Nightscout, and a Tasker, Shortcuts or HTTP trigger endpoint can start a check the moment the activity ends.\n\nIt is one Go binary: PocketBase for database, auth and admin, gomponents and Datastar for the server-rendered UI, plus an optional chart photo (glucose, heart rate and elevation panels) drawn by Glucava itself. It also has ntfy, webhook and email notifications, an edit-page canary that notices when Strava changes its markup, weekly summaries, encrypted secrets with key rotation, and a demo mode with fake data (\"make mock\"). Everything is AGPL-3.0 and Docker-ready. It is not a medical device and is documented as such.",
@@ -445,7 +445,7 @@
       "repo": "https://github.com/MrCodeEU/goDrive",
       "homepage": null,
       "featured": true,
-      "order": 4,
+      "order": 6,
       "topics": [
         "Go",
         "Flutter",
@@ -758,7 +758,7 @@
       "repo": "https://github.com/MrCodeEU/nightscout-tray",
       "homepage": null,
       "featured": true,
-      "order": 3,
+      "order": 5,
       "topics": [
         "Go",
         "Wails",
@@ -813,8 +813,8 @@
       "description_de": "Ein meinungsstarkes Go-Service-Grundgerüst mit GitHub Actions CI/CD, Multi-Environment Docker-Builds und direkt integrierter Homelab Caddy-Konfiguration. Klonen und umbenennen für einen produktionsfertigen Go-Service.",
       "repo": "https://github.com/MrCodeEU/service-template",
       "homepage": null,
-      "featured": true,
-      "order": 20,
+      "featured": false,
+      "order": 150,
       "topics": [
         "Go",
         "Template",
@@ -857,7 +857,7 @@
       "repo": "https://github.com/MrCodeEU/sudoku-gen",
       "homepage": "https://sudoku.mljr.eu/",
       "featured": true,
-      "order": 10,
+      "order": 4,
       "topics": [
         "Go",
         "Algorithms",
