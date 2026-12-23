@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-22T10:59:20Z",
+  "generated_at": "2026-12-23T09:20:01Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -347,7 +347,7 @@
         "/assets/portfolio/face-auth/3.webp"
       ],
       "featured": false,
-      "order": 50,
+      "order": 205,
       "links": [],
       "long_desc": "face-auth is a Linux PAM module written in Rust that authenticates logins using facial recognition, targeting IR cameras and Windows Hello–compatible infrared hardware so it isn't fooled by a printed photo or a phone screen the way plain RGB face-unlock can be.\n\nA liveness/anti-spoofing check runs before a match is accepted, and a separate egui-based graphical configuration tool handles enrolling faces and tuning thresholds without hand-editing config files. Because it's a standard PAM module, it drops into any PAM-aware stack — login, sudo, a display manager — alongside or instead of password auth, with the actual recognition and liveness logic implemented in Rust for memory safety in a process that runs with elevated authentication privileges.",
       "long_desc_de": "face-auth ist ein in Rust geschriebenes Linux-PAM-Modul, das Logins per Gesichtserkennung authentifiziert, ausgerichtet auf IR-Kameras und Windows-Hello-kompatible Infrarot-Hardware, sodass es sich nicht durch ein ausgedrucktes Foto oder einen Smartphone-Bildschirm täuschen lässt wie einfache RGB-Gesichtsentsperrung.\n\nVor jeder akzeptierten Übereinstimmung läuft eine Liveness-/Anti-Spoofing-Prüfung, und ein separates, egui-basiertes grafisches Konfigurationstool übernimmt das Erfassen von Gesichtern und das Anpassen von Schwellenwerten, ohne Konfigurationsdateien händisch zu bearbeiten. Da es ein Standard-PAM-Modul ist, lässt es sich in jeden PAM-fähigen Stack einklinken — Login, sudo, einen Display-Manager — neben oder statt Passwort-Authentifizierung, wobei die eigentliche Erkennungs- und Liveness-Logik aus Gründen der Speichersicherheit in Rust implementiert ist, in einem Prozess mit erhöhten Authentifizierungsrechten.",
@@ -386,8 +386,8 @@
         "/assets/portfolio/glucava/4.webp",
         "/assets/portfolio/glucava/5.webp"
       ],
-      "featured": false,
-      "order": 5,
+      "featured": true,
+      "order": 3,
       "links": [],
       "long_desc": "Strava's API is paywalled, and I wanted my blood glucose next to my runs and rides without paying for it. Glucava is a free, self-hosted answer: when an activity finishes it takes the glucose readings from the activity window and writes a short block into the description, for example \"TIR 92% | min 78 | max 164 | avg 112 mg/dL\" plus a sparkline. It replaces only its own block and leaves the rest of the text alone.\n\nSince there is no API access, the write goes through a headless Chrome session that drives Strava's edit page with the user's own session. To get that session, a remote sign-in browser shows up inside the web UI: you log in to Strava as usual, Glucava keeps only the cookies, encrypted, and never sees the password. Glucose comes from Dexcom Share, FreeStyle Libre (via LibreLinkUp) or Nightscout, and a Tasker, Shortcuts or HTTP trigger endpoint can start a check the moment the activity ends.\n\nIt is one Go binary: PocketBase for database, auth and admin, gomponents and Datastar for the server-rendered UI, plus an optional chart photo (glucose, heart rate and elevation panels) drawn by Glucava itself. It also has ntfy, webhook and email notifications, an edit-page canary that notices when Strava changes its markup, weekly summaries, encrypted secrets with key rotation, and a demo mode with fake data (\"make mock\"). Everything is AGPL-3.0 and Docker-ready. It is not a medical device and is documented as such.",
       "long_desc_de": "Strava-API-Zugriff kostet Geld, und ich wollte meinen Blutzucker neben meinen Läufen und Radfahrten sehen, ohne dafür zu zahlen. Glucava ist die freie, selbst gehostete Antwort: Wenn eine Aktivität endet, nimmt es die Glukosewerte aus dem Aktivitätszeitraum und schreibt einen kurzen Block in die Beschreibung, zum Beispiel \"TIR 92% | min 78 | max 164 | avg 112 mg/dL\" plus eine Sparkline. Es ersetzt nur seinen eigenen Block und lässt den restlichen Text unangetastet.\n\nDa es keinen API-Zugriff gibt, läuft das Schreiben über eine Headless-Chrome-Sitzung, die Stravas Bearbeiten-Seite mit der eigenen Sitzung des Nutzers bedient. Für diese Sitzung erscheint ein Remote-Anmeldebrowser direkt in der Weboberfläche: Man meldet sich wie gewohnt bei Strava an, Glucava behält nur die Cookies, verschlüsselt, und sieht das Passwort nie. Die Glukosedaten kommen von Dexcom Share, FreeStyle Libre (über LibreLinkUp) oder Nightscout, und ein Trigger-Endpunkt für Tasker, Kurzbefehle oder HTTP kann eine Prüfung starten, sobald die Aktivität endet.\n\nEs ist eine einzige Go-Binärdatei: PocketBase für Datenbank, Auth und Admin, gomponents und Datastar für die serverseitig gerenderte Oberfläche, dazu ein optionales Diagrammfoto (Glukose-, Herzfrequenz- und Höhenpanels), das Glucava selbst zeichnet. Außerdem gibt es ntfy-, Webhook- und E-Mail-Benachrichtigungen, einen Canary, der merkt, wenn Strava sein Markup ändert, Wochenzusammenfassungen, verschlüsselte Secrets mit Schlüsselrotation und einen Demo-Modus mit Fake-Daten (\"make mock\"). Alles steht unter AGPL-3.0 und ist Docker-fertig. Es ist kein Medizinprodukt und ist auch so dokumentiert.",
@@ -414,7 +414,7 @@
         "/assets/portfolio/godrive/3.webp"
       ],
       "featured": true,
-      "order": 4,
+      "order": 6,
       "links": [
         {
           "name": "Demo",
@@ -646,7 +646,7 @@
         "/assets/portfolio/nightscout-tray/3.webp"
       ],
       "featured": true,
-      "order": 3,
+      "order": 5,
       "links": [],
       "long_desc": "nightscout-tray is a Wails3 app (Go backend, native webview frontend) that turns a continuous glucose monitor's Nightscout feed into a system tray icon. Every poll, it rasterizes a fresh 32×32 PNG on the fly with the gg 2D graphics library: a rounded rect colored by urgency status, the current glucose value as anchored text, and a direction arrow for the trend — recomputed each tick rather than swapped between a fixed set of pre-rendered icons.\n\nA separate prediction package implements an OpenAPS-style oref algorithm against recent glucose history to estimate where the value is heading, feeding configurable threshold notifications. The same binary builds natively for Windows, macOS, and Linux through Wails3's cross-platform webview bridge, with mobile builds (Android/iOS) cross-compiled through the project's own CI pipeline.",
       "long_desc_de": "nightscout-tray ist eine Wails3-App (Go-Backend, native Webview-Oberfläche), die den Nightscout-Feed eines Kontinuierlich-Glukose-Messgeräts in ein Systemtray-Icon verwandelt. Bei jedem Poll wird mit der 2D-Grafikbibliothek gg live ein frisches 32×32-PNG gerendert: ein nach Dringlichkeitsstatus eingefärbtes abgerundetes Rechteck, der aktuelle Glukosewert als verankerter Text und ein Richtungspfeil für den Trend — bei jedem Tick neu berechnet statt zwischen einer festen Menge vorgerenderter Icons umgeschaltet.\n\nEin separates Vorhersage-Package implementiert einen oref-ähnlichen Algorithmus im OpenAPS-Stil gegen die jüngste Glukosehistorie, um abzuschätzen, wohin sich der Wert entwickelt, und füttert konfigurierbare Schwellenwert-Benachrichtigungen. Dasselbe Binary baut nativ für Windows, macOS und Linux über Wails3s plattformübergreifende Webview-Bridge, mit Mobile-Builds (Android/iOS), die über die eigene CI-Pipeline des Projekts cross-compiliert werden.",
@@ -704,8 +704,8 @@
         "/assets/portfolio/service-template/0.webp",
         "/assets/portfolio/service-template/1.webp"
       ],
-      "featured": true,
-      "order": 20,
+      "featured": false,
+      "order": 150,
       "links": [
         {
           "name": "Prod",
@@ -748,7 +748,7 @@
         "/assets/portfolio/sudoku-gen/3.webp"
       ],
       "featured": true,
-      "order": 10,
+      "order": 4,
       "links": [
         {
           "name": "Live",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-22T10:59:20Z",
+    "generated_at": "2026-12-23T09:20:01Z",
     "total_stats": {
       "count": 468,
       "distance": 2161005,
@@ -1840,13 +1840,9 @@
     "year": "2026"
   },
   "github_stats": {
-    "commits_year": 1787,
+    "commits_year": 1797,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-23",
-        "count": 10
-      },
       {
         "date": "2025-12-24",
         "count": 0
@@ -3301,137 +3297,141 @@
       },
       {
         "date": "2026-12-22",
-        "count": 0
+        "count": 28
+      },
+      {
+        "date": "2026-12-23",
+        "count": 12
       }
     ],
     "language_share": [
       {
         "name": "Go",
-        "pct": 33.41803105531471
+        "pct": 33.39084797634593
       },
       {
         "name": "Svelte",
-        "pct": 15.902429659194029
+        "pct": 15.8897532311164
       },
       {
         "name": "JavaScript",
-        "pct": 9.388393385034616
+        "pct": 9.380909541618207
       },
       {
         "name": "HTML",
-        "pct": 6.7922772258811115
+        "pct": 6.78686284483479
       },
       {
         "name": "CSS",
-        "pct": 6.124702221596292
+        "pct": 6.119819989832162
       },
       {
         "name": "TypeScript",
-        "pct": 4.38246106792337
+        "pct": 4.378967642470712
       },
       {
         "name": "Shell",
-        "pct": 4.014325250412871
+        "pct": 3.987932678262923
       },
       {
         "name": "Rust",
-        "pct": 2.8273569501114055
+        "pct": 2.8251031569618066
       },
       {
         "name": "TeX",
-        "pct": 2.5240381740952387
+        "pct": 2.5220261678128773
       },
       {
         "name": "C#",
-        "pct": 2.3085017478080982
+        "pct": 2.306661553762263
       },
       {
         "name": "Puppet",
-        "pct": 2.202384353031992
+        "pct": 2.247286103841389
       },
       {
         "name": "Python",
-        "pct": 1.7530827455268467
+        "pct": 1.7516852969725025
       },
       {
         "name": "Kotlin",
-        "pct": 1.5884991437002511
+        "pct": 1.587232890959127
       },
       {
         "name": "Dart",
-        "pct": 1.5749205813537905
+        "pct": 1.5736651525982253
       },
       {
         "name": "ASP.NET",
-        "pct": 1.207223210572678
+        "pct": 1.2062608872968996
       },
       {
         "name": "Ruby",
-        "pct": 0.7682118149435931
+        "pct": 0.7944096669737551
       },
       {
         "name": "Vue",
-        "pct": 0.5557113001008428
+        "pct": 0.5552683216077053
       },
       {
         "name": "ShaderLab",
-        "pct": 0.534719002148389
+        "pct": 0.5342927574098338
       },
       {
         "name": "Makefile",
-        "pct": 0.48240433557384044
+        "pct": 0.48201979283444196
       },
       {
         "name": "SCSS",
-        "pct": 0.30361771696802126
+        "pct": 0.3033756918036456
       },
       {
         "name": "HCL",
-        "pct": 0.2644298797460197
+        "pct": 0.26425228187255234
       },
       {
         "name": "Dockerfile",
-        "pct": 0.23393790265685432
+        "pct": 0.26370134142051965
       },
       {
         "name": "Typst",
-        "pct": 0.20861428246864108
+        "pct": 0.20844798813473403
       },
       {
         "name": "Swift",
-        "pct": 0.17099422446081017
+        "pct": 0.17085791849785223
       },
       {
         "name": "Java",
-        "pct": 0.14662057218626812
+        "pct": 0.14650369538329822
       },
       {
         "name": "HLSL",
-        "pct": 0.09296399289450573
+        "pct": 0.09288988778006775
       },
       {
         "name": "Go Template",
-        "pct": 0.08970221495315928
+        "pct": 0.08963070992527189
       },
       {
         "name": "NSIS",
-        "pct": 0.0824213419924348
+        "pct": 0.08235564082373165
       },
       {
         "name": "GLSL",
-        "pct": 0.04116749063650507
+        "pct": 0.04113467447285121
       },
       {
         "name": "jq",
-        "pct": 0.008742362058680116
+        "pct": 0.008735393191265484
       },
       {
         "name": "Objective-C",
-        "pct": 0.005792811333715092
+        "pct": 0.005788193664729104
       },
       {
         "name": "Vim Snippet",
-        "pct": 0.001321983320423513
+        "pct": 0.0013209295175241878
       }
     ]
   },
@@ -3525,25 +3525,27 @@
             "num": "5",
             "title": "Appliances und DR-Drill",
             "summary": "Unraid-NAS, WD-NAS und Home Assistant übers Overlay; Neuaufbau eines Hosts nur aus Repo und Backups.",
-            "status": "active"
+            "status": "done",
+            "date": "2026-11-26"
           },
           {
             "num": "6",
             "title": "Identity-Provider-PoC",
-            "summary": "Zitadel gegen Authelia für Web-, Ziti- und SSH-Login.",
-            "status": "planned"
+            "summary": "Zitadel gegen Authelia für Web-, Ziti- und SSH-Login. Ergebnis: Authelia bleibt.",
+            "status": "done",
+            "date": "2026-11-26"
           },
           {
             "num": "7",
             "title": "Kontrollen auf Host und LAN",
             "summary": "firewalld mit Default-Deny, getrennte Docker-Netze, eingeschränkter Egress.",
-            "status": "planned"
+            "status": "done"
           },
           {
             "num": "8",
             "title": "Abschluss-Gate",
-            "summary": "Alle Messwerte erneut gegen die Ausgangsbasis gemessen.",
-            "status": "planned"
+            "summary": "Alle Messwerte erneut gegen die Ausgangsbasis gemessen. Tailscale bleibt als Notfallzugang.",
+            "status": "done"
           }
         ]
       }
@@ -3637,25 +3639,27 @@
             "num": "5",
             "title": "Appliances and DR drill",
             "summary": "Unraid NAS, WD NAS and Home Assistant on the overlay; rebuild a host from the repo and backups alone.",
-            "status": "active"
+            "status": "done",
+            "date": "2026-11-26"
           },
           {
             "num": "6",
             "title": "Identity provider PoC",
-            "summary": "Zitadel against Authelia for web, Ziti and SSH login.",
-            "status": "planned"
+            "summary": "Zitadel against Authelia for web, Ziti and SSH login. Result: stay on Authelia.",
+            "status": "done",
+            "date": "2026-11-26"
           },
           {
             "num": "7",
             "title": "Host and LAN controls",
             "summary": "firewalld default deny, separate Docker networks, restricted egress.",
-            "status": "planned"
+            "status": "done"
           },
           {
             "num": "8",
             "title": "Final gate",
-            "summary": "Every metric measured again against the baseline.",
-            "status": "planned"
+            "summary": "Every metric measured again against the baseline. Tailscale stays as emergency access.",
+            "status": "done"
           }
         ]
       }
@@ -4076,18 +4080,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-22",
-      "ctl": 17.401617,
-      "atl": 26.092531,
-      "form": -8.690914,
-      "resting_heartrate": 56,
-      "hrv": 45,
-      "sleep_time": 30660,
-      "sleep_score": 85,
-      "sleep_quality": 2,
-      "steps": 1497
-    },
     {
       "date": "2026-06-23",
       "ctl": 16.992186,
@@ -5996,6 +5988,12 @@
       "sleep_score": 79,
       "sleep_quality": 3,
       "steps": 20
+    },
+    {
+      "date": "2026-12-23",
+      "ctl": 7.3671823,
+      "atl": 2.694375,
+      "form": 4.6728073
     }
   ]
 }
