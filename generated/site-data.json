@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-26T10:48:41Z",
+  "generated_at": "2026-12-27T10:57:06Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,22 +945,39 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-26T10:48:41Z",
+    "generated_at": "2026-12-27T10:57:06Z",
     "total_stats": {
-      "count": 468,
-      "distance": 2161005,
-      "moving_time": 1238211,
-      "elapsed_time": 1330583,
-      "elevation_gain": 41786.41525099999
+      "count": 469,
+      "distance": 2171039,
+      "moving_time": 1242215,
+      "elapsed_time": 1334590,
+      "elevation_gain": 41852.239774999995
     },
     "year_to_date_stats": {
-      "count": 121,
-      "distance": 368779,
-      "moving_time": 380123,
-      "elapsed_time": 396870,
-      "elevation_gain": 11559.170474999997
+      "count": 122,
+      "distance": 378813,
+      "moving_time": 384127,
+      "elapsed_time": 400877,
+      "elevation_gain": 11624.994998999997
     },
     "recent_activities": [
+      {
+        "id": 228355785,
+        "name": "Morning Laufen",
+        "distance": 10034,
+        "moving_time": 4004,
+        "elapsed_time": 4007,
+        "total_elevation_gain": 65.824524,
+        "type": "Run",
+        "start_date": "2026-12-27T10:41:09Z",
+        "start_date_local": "2026-12-27T10:41:09Z",
+        "average_pace": 6.650704974727322,
+        "average_speed": 2.506,
+        "max_speed": 2.924,
+        "average_heartrate": 177,
+        "max_heartrate": 190,
+        "calories": 986
+      },
       {
         "id": 221283892,
         "name": "Lunch Training",
@@ -1088,23 +1105,6 @@
         "start_date_local": "2026-11-05T16:50:49Z",
         "average_heartrate": 114,
         "max_heartrate": 152,
-        "calories": 442
-      },
-      {
-        "id": 204260810,
-        "name": "Morning Laufen",
-        "distance": 5035,
-        "moving_time": 1832,
-        "elapsed_time": 1832,
-        "total_elevation_gain": 40.629547,
-        "type": "Run",
-        "start_date": "2026-11-01T10:30:51Z",
-        "start_date_local": "2026-11-01T10:30:51Z",
-        "average_pace": 5.98014591556034,
-        "average_speed": 2.787,
-        "max_speed": 3.356,
-        "average_heartrate": 176,
-        "max_heartrate": 190,
         "calories": 442
       }
     ],
@@ -1276,11 +1276,28 @@
       {
         "type": "running",
         "label": "Running",
-        "count": 220,
-        "total_time": 704109,
-        "total_distance": 1739790,
-        "avg_heartrate": 166.88181818181818,
+        "count": 221,
+        "total_time": 708113,
+        "total_distance": 1749824,
+        "avg_heartrate": 166.92760180995475,
         "activities": [
+          {
+            "id": 228355785,
+            "name": "Morning Laufen",
+            "distance": 10034,
+            "moving_time": 4004,
+            "elapsed_time": 4007,
+            "total_elevation_gain": 65.824524,
+            "type": "Run",
+            "start_date": "2026-12-27T10:41:09Z",
+            "start_date_local": "2026-12-27T10:41:09Z",
+            "average_pace": 6.650704974727322,
+            "average_speed": 2.506,
+            "max_speed": 2.924,
+            "average_heartrate": 177,
+            "max_heartrate": 190,
+            "calories": 986
+          },
           {
             "id": 214556549,
             "name": "Afternoon Laufen",
@@ -1348,23 +1365,6 @@
             "average_heartrate": 172,
             "max_heartrate": 188,
             "calories": 417
-          },
-          {
-            "id": 186212745,
-            "name": "Morning Laufen",
-            "distance": 20916,
-            "moving_time": 9392,
-            "elapsed_time": 9395,
-            "total_elevation_gain": 279.5261,
-            "type": "Run",
-            "start_date": "2026-09-13T10:31:08Z",
-            "start_date_local": "2026-09-13T10:31:08Z",
-            "average_pace": 7.4839095943721,
-            "average_speed": 2.227,
-            "max_speed": 3.311,
-            "average_heartrate": 173,
-            "max_heartrate": 184,
-            "calories": 2254
           }
         ]
       },
@@ -1832,21 +1832,17 @@
       },
       {
         "month": "2026-12",
-        "count": 3,
-        "distance": 71512,
-        "time": 25893
+        "count": 4,
+        "distance": 81546,
+        "time": 29897
       }
     ],
     "year": "2026"
   },
   "github_stats": {
-    "commits_year": 1832,
+    "commits_year": 1822,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2025-12-27",
-        "count": 11
-      },
       {
         "date": "2025-12-28",
         "count": 5
@@ -3302,6 +3298,10 @@
       {
         "date": "2026-12-26",
         "count": 4
+      },
+      {
+        "date": "2026-12-27",
+        "count": 0
       }
     ],
     "language_share": [
@@ -4080,18 +4080,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-06-26",
-      "ctl": 16.785461,
-      "atl": 19.03657,
-      "form": -2.2511089999999996,
-      "resting_heartrate": 57,
-      "hrv": 45,
-      "sleep_time": 24360,
-      "sleep_score": 70,
-      "sleep_quality": 3,
-      "steps": 10886
-    },
     {
       "date": "2026-06-27",
       "ctl": 16.390528,
@@ -5981,20 +5969,36 @@
     {
       "date": "2026-12-25",
       "ctl": 7.0245857,
-      "atl": 1.5563425,
-      "form": 5.4682432,
+      "atl": 2.0247617,
+      "form": 4.999824,
       "resting_heartrate": 53,
       "hrv": 50,
       "sleep_time": 24540,
       "sleep_score": 68,
       "sleep_quality": 3,
-      "steps": 799
+      "steps": 845
     },
     {
       "date": "2026-12-26",
       "ctl": 6.859309,
-      "atl": 1.3491589,
-      "form": 5.5101501
+      "atl": 1.7552211,
+      "form": 5.1040879,
+      "resting_heartrate": 52,
+      "sleep_time": 33420,
+      "sleep_score": 81,
+      "sleep_quality": 2,
+      "steps": 1379
+    },
+    {
+      "date": "2026-12-27",
+      "ctl": 9.074281,
+      "atl": 14.966894,
+      "form": -5.892613000000001,
+      "resting_heartrate": 53,
+      "sleep_time": 28140,
+      "sleep_score": 83,
+      "sleep_quality": 2,
+      "steps": 91
     }
   ]
 }
