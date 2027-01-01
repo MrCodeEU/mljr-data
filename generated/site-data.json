@@ -1,6 +1,6 @@
 {
   "schema_version": "site-data.v1",
-  "generated_at": "2026-12-31T11:55:54Z",
+  "generated_at": "2027-01-01T12:10:42Z",
   "github_projects": [
     {
       "id": "AOC2024",
@@ -945,7 +945,7 @@
     ]
   },
   "strava_data": {
-    "generated_at": "2026-12-31T11:55:54Z",
+    "generated_at": "2027-01-01T12:10:42Z",
     "total_stats": {
       "count": 469,
       "distance": 2171039,
@@ -954,11 +954,11 @@
       "elevation_gain": 41852.239774999995
     },
     "year_to_date_stats": {
-      "count": 122,
-      "distance": 378813,
-      "moving_time": 384127,
-      "elapsed_time": 400877,
-      "elevation_gain": 11624.994998999997
+      "count": 0,
+      "distance": 0,
+      "moving_time": 0,
+      "elapsed_time": 0,
+      "elevation_gain": 0
     },
     "recent_activities": [
       {
@@ -1837,16 +1837,12 @@
         "time": 29897
       }
     ],
-    "year": "2026"
+    "year": "2027"
   },
   "github_stats": {
-    "commits_year": 1840,
+    "commits_year": 1839,
     "longest_streak": 19,
     "contributions": [
-      {
-        "date": "2026-01-01",
-        "count": 3
-      },
       {
         "date": "2026-01-02",
         "count": 3
@@ -3301,6 +3297,10 @@
       },
       {
         "date": "2026-12-31",
+        "count": 0
+      },
+      {
+        "date": "2027-01-01",
         "count": 0
       }
     ],
@@ -5936,6 +5936,7 @@
       "atl": 1.7552211,
       "form": 5.1040879,
       "resting_heartrate": 52,
+      "hrv": 51,
       "sleep_time": 33420,
       "sleep_score": 81,
       "sleep_quality": 2,
@@ -5947,6 +5948,7 @@
       "atl": 14.966894,
       "form": -5.892613000000001,
       "resting_heartrate": 53,
+      "hrv": 51,
       "sleep_time": 28200,
       "sleep_score": 83,
       "sleep_quality": 2,
@@ -5958,6 +5960,7 @@
       "atl": 12.97447,
       "form": -4.113692,
       "resting_heartrate": 57,
+      "hrv": 47,
       "sleep_time": 30780,
       "sleep_score": 82,
       "sleep_quality": 2,
@@ -5969,6 +5972,7 @@
       "atl": 11.247281,
       "form": -2.594982,
       "resting_heartrate": 53,
+      "hrv": 54,
       "sleep_time": 28140,
       "sleep_score": 83,
       "sleep_quality": 2,
@@ -5980,6 +5984,7 @@
       "atl": 9.750019,
       "form": -1.3012940000000004,
       "resting_heartrate": 53,
+      "hrv": 47,
       "sleep_time": 28140,
       "sleep_score": 80,
       "sleep_quality": 2,
@@ -5991,10 +5996,22 @@
       "atl": 8.452076,
       "form": -0.20213500000000018,
       "resting_heartrate": 55,
-      "sleep_time": 20040,
-      "sleep_score": 58,
+      "hrv": 51,
+      "sleep_time": 37140,
+      "sleep_score": 72,
+      "sleep_quality": 3,
+      "steps": 9127
+    },
+    {
+      "date": "2027-01-01",
+      "ctl": 8.055834,
+      "atl": 7.3269176,
+      "form": 0.728916400000001,
+      "resting_heartrate": 56,
+      "sleep_time": 9900,
+      "sleep_score": 44,
       "sleep_quality": 4,
-      "steps": 6
+      "steps": 1848
     }
   ]
 }
